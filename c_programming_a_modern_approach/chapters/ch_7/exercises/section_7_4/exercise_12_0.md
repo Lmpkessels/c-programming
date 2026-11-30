@@ -1,0 +1,1 @@
+d = i + f where d = double, i = int, and f = float, will convert i and f to double
