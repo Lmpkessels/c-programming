@@ -1,0 +1,1 @@
+long double is illegal in C

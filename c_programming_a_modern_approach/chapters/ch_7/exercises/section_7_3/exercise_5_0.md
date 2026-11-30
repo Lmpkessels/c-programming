@@ -1,0 +1,1 @@
+0101 is an illegal way in C to write the number 65
